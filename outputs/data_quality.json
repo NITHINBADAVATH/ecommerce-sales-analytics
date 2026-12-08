@@ -1,0 +1,7 @@
+{
+  "raw_rows": 12060,
+  "duplicate_rows": 60,
+  "invalid_rows": 90,
+  "clean_rows": 11910,
+  "rejected_rows": 150
+}

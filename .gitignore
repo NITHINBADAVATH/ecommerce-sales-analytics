@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.venv/
+outputs/sales.db
+data/*.csv
+outputs/rejected_orders.csv
+outputs/dashboard.png
+.DS_Store
